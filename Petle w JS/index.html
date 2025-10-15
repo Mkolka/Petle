@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pl">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Petle w JS</title>
+    </head>
+    <body>
+        <h2>1) Pętla while od -3 do -7</h2>
+        <div id="while-output"></div>
+
+        <hr>
+
+        <h2>2) Pętla for -5 paragrfów</h2>
+        <div id="for-output"></div>
+    </body>
+    <script>
+        ////////////////while/////////////////////////
+        let i = -3;
+        let whileContent = "";
+
+        while(i >= -7) {
+            whileContent +=`<p>Liczba: ${i}</p>`;
+            i--;
+        }
+
+        document.getElementById("while-output").innerHTML = whileContent;
+        //////////////////for//////////////////////////
+        let forContent="";
+
+        for(let j = 1; j <= 5; j++) {
+            forContent+=`<p>To jest paragraf numer ${j}</p>`;
+        }
+
+        document.getElementById("for-output").innerHTML = forContent;
+
+    </script>
+</html>
